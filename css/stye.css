@@ -1,0 +1,220 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --main-color: #ffa500;
+  --sec-color: #f9f9f9;
+  --transitions: all 0.3s ease-in;
+}
+ 
+/* start navbar */
+.logo {
+  width: 140px;
+  outline: none;
+}
+
+nav li a {
+  color: black !important;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transitions);
+}
+
+li.btn-gold a:hover {
+  background-color: var(--main-color);
+  color: white !important;
+  border-radius: 5px;
+  padding: 10px 5px;
+}
+
+.btn-outline-gold {
+  --bs-btn-color: black;
+  --bs-btn-hover-color: white;
+  --bs-btn-border-color: var(--main-color);
+  --bs-btn-hover-bg: var(--main-color);
+  --bs-btn-hover-border-color: var(--main-color);
+  --bs-btn-active-bg: var(--main-color);
+  --bs-btn-active-border-color: var(--main-color);
+  --bs-btn-disabled-color: var(--main-color);
+  --bs-btn-disabled-border-color: var(--main-color);
+}
+
+nav .form-control:focus {
+  border-color: var(--main-color);
+  outline: 0;
+  box-shadow: 0 0 0 0.25rem #ffa6003d;
+}
+
+/* end navbar */
+
+/* start slider */
+.slide img {
+  height: 100vh;
+  object-fit: cover;
+}
+
+.info-carousel {
+  background-color: var(--main-color);
+  border-radius: 20px;
+}
+
+.carousel-indicators button {
+  background-color: black !important;
+}
+
+/* end slider */
+
+/* start icons */
+.destination h2 {
+  color: var(--main-color) !important;
+}
+.items-icons {
+  width: fit-content;
+  top: 50%;
+  transform: translateY(-50%) !important;
+  transform: var(--transitions);
+}
+.items-icons i:hover {
+  transform: scale(1.12);
+}
+/* end icons */
+
+/* start destination */
+.card-box h4 {
+  margin: 8px 0;
+  color: var(--main-color) !important;
+}
+ 
+.card-box img {
+  cursor: pointer;
+  transition: var(--transitions);
+}
+.card-box img:hover {
+  transform: scale(1.1);
+}
+
+/* end destination */
+
+/* Thanks for start section */
+.Thanks_section h2 {
+  color: var(--main-color) !important;
+}
+.wraper-feedback .box {
+  position: relative;
+}
+.zoneCver {
+  color: transparent;
+  background-color: var(--main-color);
+  width: 100%;
+  height: 0;
+  position: absolute;
+  top: 0; 
+  z-index: 8;
+  transition: var(--transitions);
+}
+.wraper-feedback:hover .zoneCver {
+  height: 100%;
+  z-index: 5;
+  transition: var(--transitions);
+  cursor: pointer;
+}
+.zoneCver .ThanksMessage:hover {
+  color: var(--sec-color);
+}
+/* Thanks for end section */
+
+/* start section news */
+.news {
+  .wrapper-content {
+    background-color: var(--sec-color);
+  }
+  .wrapper-text {
+    padding: 8px;
+    line-height: 1.6;
+  }
+
+  .btn-controls {
+    background-color: var(--sec-color);
+    border: none; 
+    border-radius: 5px;
+    padding: 0 8px;
+    transition: var(--transitions);
+    cursor: pointer;
+  }
+  h3 ,h2{
+    color: var(--main-color) !important;
+  }
+  .btn-controls:hover {
+    color: white !important;
+    background-color: var(--main-color);
+  }
+}
+
+.trapezoid1 {
+  clip-path: polygon(24% 0%, 100% 0%, 100% 100%, 5% 100%); 
+  object-fit: cover;
+  height: 100%; 
+}
+.trapezoid2 {
+  clip-path: polygon(0% 0%, 65% 0%, 90% 100%, 0% 100%) ; 
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+
+@media (max-width: 985px) {
+  .news { 
+    .wrapper .wrapper-content{
+      border-radius: 8px; 
+    }
+    .trapezoid1 {
+      clip-path: none !important;
+      margin-top: 8px;
+    }
+    .trapezoid2 {
+      clip-path: none !important;
+    }
+    img {
+      width: 100%;
+      cursor: pointer;
+      border-radius: 8px;
+      transition: var(--transitions);
+    }
+    img:hover {
+      transform: scale(1.12); 
+
+    }
+    .controls {
+      text-align: center;
+    }
+  }
+}
+/* end section news */
+/* start section join us */
+.Join_us {
+  h4,h2 {
+    color: var(--main-color) !important;
+  }
+  .box-text {
+    border-radius: 20px; 
+  }
+  .box{
+    transition: var(--transitions);
+  }
+  .box:hover{
+    transform: scale(1.02); 
+  }
+}
+/* end section join us */
+
+/* start footer section */
+footer {
+  h3 {
+    color: var(--main-color);
+  }
+}
+/* end footer section */
+ 
